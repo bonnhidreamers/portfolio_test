@@ -18,7 +18,24 @@
   </head>
   <body class="bg-white text-[#111110] antialiased selection:bg-[#2563EB]/15 selection:text-[#1D4ED8]">
     <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <script type="module" src="./src/main.tsx"></script>
+    <script>
+      (function () {
+        var hasViteClient = !!document.querySelector('script[src*="@vite/client"]');
+        var hasRawTsxEntry = !!document.querySelector('script[src*="src/main.tsx"]');
+        if (hasRawTsxEntry && !hasViteClient) {
+          var css = document.createElement('link');
+          css.rel = 'stylesheet';
+          css.href = './gh-pages/assets/portfolio.css';
+          document.head.appendChild(css);
+
+          var js = document.createElement('script');
+          js.type = 'module';
+          js.src = './gh-pages/assets/portfolio.js';
+          document.body.appendChild(js);
+        }
+      })();
+    </script>
   </body>
 </html>
 
