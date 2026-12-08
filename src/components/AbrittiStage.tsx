@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Pause, Play, RotateCcw, Volume2 } from 'lucide-react';
 import { ABRITTI_PIECES, AbrittiPiece } from '../data/portfolioData';
 import { ResilientImage } from './ResilientImage';
+import abrittiStageImg from '../assets/images/abritti_stage_1794301040649.jpg';
 
 function formatTime(seconds: number): string {
   const mins = Math.floor(seconds / 60);
@@ -156,7 +157,7 @@ export function AbrittiStage() {
 
             <div className="overflow-hidden rounded-2xl border border-stone-800 bg-stone-900">
               <ResilientImage
-                src="/src/assets/images/abritti_stage_1794301040649.jpg"
+                src={abrittiStageImg}
                 alt="Bonnhi performing Bengali poetry recitation on an intimate stage under warm spotlight"
                 fallbackTitle="Abritti Stage Performance"
                 className="w-full aspect-[4/3] object-cover"

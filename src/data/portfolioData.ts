@@ -1,3 +1,6 @@
+import travelMountainsImg from '../assets/images/travel_mountains_1794301041081.jpg';
+import travelCoastalImg from '../assets/images/travel_coastal_1794301041322.jpg';
+
 export interface TeachingTrack {
   id: string;
   title: string;
@@ -216,7 +219,7 @@ export const TRAVEL_ENTRIES: TravelEntry[] = [
     category: 'mountains',
     date: 'November 2025',
     camera: '35mm · f/4 · ISO 200',
-    image: '/src/assets/images/travel_mountains_1794301041081.jpg',
+    image: travelMountainsImg,
     featured: true,
     story:
       'Four days of steady ascent through rhododendron forests led to this ridgeline above the morning mist. Watching first light touch the distant peaks reminded me why slow travel teaches patience.',
@@ -229,7 +232,7 @@ export const TRAVEL_ENTRIES: TravelEntry[] = [
     category: 'coastal',
     date: 'January 2025',
     camera: '50mm · f/2.8 · ISO 400',
-    image: '/src/assets/images/travel_coastal_1794301041322.jpg',
+    image: travelCoastalImg,
     featured: false,
     story:
       'When the fishing boats return before twilight, the entire coastline settles into a warm amber hush. I spent two evenings sketching and recording wave rhythms for a creative coding study.',
@@ -242,7 +245,7 @@ export const TRAVEL_ENTRIES: TravelEntry[] = [
     category: 'mountains',
     date: 'August 2024',
     camera: '35mm · f/5.6 · ISO 100',
-    image: '/src/assets/images/travel_mountains_1794301041081.jpg',
+    image: travelMountainsImg,
     featured: false,
     story:
       'Monsoon clouds roll across the bamboo ridges in minutes, turning a sunlit valley into a sea of white. Ideal weather for reading poetry on wooden verandas.',

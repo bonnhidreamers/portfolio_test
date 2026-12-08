@@ -9,6 +9,8 @@ import {
   ORGANIZATION_INITIATIVES,
   TEACHING_TRACKS,
 } from './data/portfolioData';
+import heroPortraitImg from './assets/images/hero_portrait_1794301040804.jpg';
+import codingWorkshopImg from './assets/images/coding_workshop_1794301042839.jpg';
 
 export default function App() {
   const [activeTrackId, setActiveTrackId] = useState(TEACHING_TRACKS[0].id);
@@ -78,7 +80,7 @@ export default function App() {
               <div className="lg:col-span-5">
                 <div className="h-full min-h-[380px] overflow-hidden rounded-2xl border border-stone-200 bg-[#F4F3EF]">
                   <ResilientImage
-                    src="/src/assets/images/hero_portrait_1794301040804.jpg"
+                    src={heroPortraitImg}
                     alt="Bonnhi in a sunlit workspace with books and laptop"
                     fallbackTitle="Bonnhi — Studio Portrait"
                     className="w-full h-full lg:h-full object-cover"
@@ -190,7 +192,7 @@ export default function App() {
 
               <div className="lg:col-span-5 overflow-hidden rounded-2xl border border-stone-200 bg-white">
                 <ResilientImage
-                  src="/src/assets/images/coding_workshop_1794301042839.jpg"
+                  src={codingWorkshopImg}
                   alt="Interactive coding workshop and mentorship session"
                   fallbackTitle="Coding Workshop Session"
                   className="w-full h-full min-h-[280px] object-cover"
